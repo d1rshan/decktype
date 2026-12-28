@@ -5,7 +5,6 @@
     "target": "ES2023",
     "useDefineForClassFields": true,
     "module": "ESNext",
-    "baseUrl": ".",
     "paths": {
       "@/*": ["./src/*"],
       "elysia": ["../../node_modules/elysia"]
